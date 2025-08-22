@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi sitio Holapau</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Paulina Lorena Diaz Severino</h1>
+        <h2>Fecha de Nacimiento: 04/08/2000</h2>
+        <h3>Vivo en Santiago, Ñuñoa, Chile</h3>
+        <p class="intro">¡Hola, este es mi primer sitio web!</p>
+    </header>
+    
+    <div class="decoration">
+        <span>🌸</span>
+        <span>🌺</span>
+        <span>🌷</span>
+    </div>
+    
+    <div class="container">
+        <div class="section foods">
+            <h4>Mis Comidas Favoritas</h4>
+            <ul>
+                <li>Spaghetti con boloñesa</li>
+                <li>Sushi</li>
+                <li>Cazuela de carne</li>
+                <li>Pizza</li>
+            </ul>
+        </div>
+        
+        <div class="section facts">
+            <table>
+                <tr>
+                    <th>Leo</th>
+                    <th>Verano</th>
+                    <th>Celeste</th>
+                </tr>
+                <tr>
+                    <td>Odio el frío</td>
+                    <td>Me gusta comer</td>
+                    <td>Amo las flores</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="section details">
+            <h4>Más sobre mí</h4>
+            <ul>
+                <li>Me encanta pasar tiempo con mi familia</li>
+                <li>Disfruto de los pequeños momentos</li>
+                <li>Me apasiona aprender cosas nuevas</li>
+                <li>Amo los animales</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="quote">
+        <strong>Amo los atardeceres y el chocolate</strong>
+        <em>Nunca es tarde para luchar por tus sueños</em>
+    </div>
+    
+    <div class="media">
+        <div class="image-container">
+            <img src="https://images.unsplash.com/photo-1731610938495-29d125003f2d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Imagen de familia representativa">
+        </div>
+        
+        <div class="video-container">
+            <video controls autoplay loop muted>
+                <source src="https://assets.codepen.io/2362/small-town.mp4" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2023 Paulina Lorena Diaz Severino - Todos los derechos reservados</p>
+    </footer>
+    
+    <script>
+        // Script para alternar entre fondos de color
+        const backgrounds = [
+            'linear-gradient(to right, #ff9a9e, #fad0c4)',
+            'linear-gradient(to right, #a1c4fd, #c2e9fb)',
+            'linear-gradient(to right, #ffecd2, #fcb69f)'
+        ];
+        
+        let currentBackground = 0;
+        
+        function changeBackground() {
+            document.body.style.background = backgrounds[currentBackground];
+            currentBackground = (currentBackground + 1) % backgrounds.length;
+        }
+        
+        // Cambiar fondo cada 10 segundos
+        setInterval(changeBackground, 10000);
+        
+        // Iniciar con un fondo aleatorio
+        document.body.style.background = backgrounds[Math.floor(Math.random() * backgrounds.length)];
+    </script>
+</body>
+</html>
